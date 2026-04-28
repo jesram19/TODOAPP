@@ -15,7 +15,7 @@ function agregarTarea(){
     const texArea = input.value.trim()
 
     if(texArea === ""){
-        mensajeError.innerHTML = "No se puede agregar una tarea vacia"
+        mensajeError.innerHTML = "Ingrese un texto para agregar la tarea"
         mensajeError.style.display = "block"
         return
     }else{
@@ -28,7 +28,7 @@ function agregarTarea(){
     //Uso del localStorage para guardar la tarea en el navegador
     guardarlocalStorage()
 
-    console.log('Finaliza duncion agregar tarea')
+    console.log('Finaliza funcion agregar tarea')
 }
 
 function crearTarea(texto, completada = false){
